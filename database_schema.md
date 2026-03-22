@@ -134,7 +134,7 @@
 
 ## Схема базы данных
 
-![Database Schema]()
+<img width="742" height="553" alt="Tourist_Bureau_Database" src="https://github.com/user-attachments/assets/a084d084-1c16-4024-8e05-a7933da0458e" />
 
 ---
 
