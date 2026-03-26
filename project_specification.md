@@ -9,7 +9,7 @@
 
 ### Описание
 Диаграмма классов отражает архитектуру системы «Туристическое бюро» и взаимодействие между основными компонентами: пользовательским интерфейсом, сервисным слоем, базой данных и структурами данных.
-<img width="1250" height="964" alt="class_" src="https://github.com/user-attachments/assets/be63fe49-0b92-4e91-84ce-1ba96483eb86" />
+<img width="1200" height="800" alt="class_" src="https://github.com/user-attachments/assets/be63fe49-0b92-4e91-84ce-1ba96483eb86" />
 
 ---
 
