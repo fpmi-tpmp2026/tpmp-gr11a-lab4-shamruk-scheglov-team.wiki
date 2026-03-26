@@ -139,8 +139,7 @@
 ---
 
 ## Файлы базы данных
-- [SQL-скрипт](https://github.com/user-attachments/files/26165177/tourist_bureau.sql)
-- [Файл базы данных SQLite (.db)](https://github.com/Polina707-lab/tpmp-lab5-work/blob/main/database/tourist_bureau.sql)
+- [SQL-скрипт](https://github.com/Polina707-lab/tpmp-lab4-work/blob/main/sql/init.sql)
 
 ---
 
