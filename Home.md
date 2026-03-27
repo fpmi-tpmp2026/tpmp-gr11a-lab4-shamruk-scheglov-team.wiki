@@ -6,7 +6,14 @@
 ---
 
 ## Ссылка на репозиторий с кодом
-[Репозиторий проекта](https://github.com/Polina707-lab/tpmp-lab5-work)
+[Репозиторий проекта](https://github.com/Polina707-lab/tpmp-lab4-work)
+
+---
+
+## Управление проектом
+
+Для организации работы команды использовалась Kanban-доска в системе Trello.
+- [доска проекта в Trello](https://trello.com/invite/b/69c1673139ccea32b1f2574b/ATTI6f8a410d7910c145652c4612e25025936799D145/tourist-bureau-project-lab-4)
 
 ---
 
