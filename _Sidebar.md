@@ -30,4 +30,4 @@
 - [Спецификация проекта](project_specification)
 - [Дополнительная спецификация](additional_specification)
 - [Схема базы данных](database_schema)
-- [Презентация проекта](Project Presentation)
+- [Презентация проекта](ProjectPresentation)
