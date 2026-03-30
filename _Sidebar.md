@@ -16,11 +16,11 @@
   - [Диаграмма компонентов](shamruk_components)
 
 - [Щеглов Иван — задание 1](scheglov_task1)
-  - [Диаграмма вариантов использования](sсheglov_use_case)
-  - [Диаграммы деятельности](sсheglov_activity)
-  - [Диаграммы классов](sсheglov_class)
-  - [Диаграммы последовательности](sсheglov_sequence)
-  - [Диаграмма компонентов](sсheglov_component)
+  - [Диаграмма вариантов использования](scheglov_use_case)
+  - [Диаграммы деятельности](scheglov_activity)
+  - [Диаграммы классов](scheglov_class)
+  - [Диаграммы последовательности](scheglov_sequence)
+  - [Диаграмма компонентов](scheglov_component)
 
 
 ---
