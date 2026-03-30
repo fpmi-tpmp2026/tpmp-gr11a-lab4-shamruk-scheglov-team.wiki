@@ -15,12 +15,12 @@
   - [Диаграммы последовательности](shamruk_sequence)
   - [Диаграмма компонентов](shamruk_components)
 
-- [Щеглов Иван — задание 1](sheglov_task1)
-  - [Диаграмма вариантов использования](sheglov_use_case)
-  - [Диаграммы деятельности](sheglov_activity)
-  - [Диаграммы классов](sheglov_class)
-  - [Диаграммы последовательности](sheglov_sequence)
-  - [Диаграмма компонентов](sheglov_component)
+- [Щеглов Иван — задание 1](sсheglov_task1)
+  - [Диаграмма вариантов использования](sсheglov_use_case)
+  - [Диаграммы деятельности](sсheglov_activity)
+  - [Диаграммы классов](sсheglov_class)
+  - [Диаграммы последовательности](sсheglov_sequence)
+  - [Диаграмма компонентов](sсheglov_component)
 
 
 ---
