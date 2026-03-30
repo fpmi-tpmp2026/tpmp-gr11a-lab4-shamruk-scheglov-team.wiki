@@ -44,6 +44,6 @@
 ---
 
 ## Диаграмма
-<img width="891" height="532" alt="2_activity_diagram" src="https://github.com/user-attachments/assets/4aa1c278-0ff8-4665-b124-66e2b851e38e" />
 
+<img width="891" height="532" alt="Untitled Diagram-Example" src="https://github.com/user-attachments/assets/89528e05-8fef-462d-9e50-3d87104fbe93" />
 
