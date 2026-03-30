@@ -20,7 +20,7 @@
   - [Диаграммы деятельности](sheglov_activity)
   - [Диаграммы классов](sheglov_class)
   - [Диаграммы последовательности](sheglov_sequence)
-  - [Диаграмма компонентов](sheglov_components)
+  - [Диаграмма компонентов](sheglov_component)
 
 
 ---
