@@ -3,8 +3,7 @@
 
 ## Диаграмма
 
-<img width="745" height="439" alt="use_case" src="https://github.com/user-attachments/assets/2aa3fbee-a8f4-4231-abac-1b603a7e69b6" />
-
+<img width="869" height="555" alt="Untitled Diagram" src="https://github.com/user-attachments/assets/f5871dfa-a6d3-4639-b3de-7d830d1a9c49" />
 
 ## Актеры
 
